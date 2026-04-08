@@ -1,0 +1,20 @@
+{
+  "name": "vikunja-qa-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript + Playwright test framework for the Vikunja QA task.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:auth": "playwright test tests/auth/auth.spec.ts",
+    "test:crud": "playwright test tests/tasks/task-crud.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.59.1",
+    "@types/node": "25.5.2",
+    "typescript": "6.0.2"
+  }
+}
